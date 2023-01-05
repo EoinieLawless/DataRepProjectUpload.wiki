@@ -13,5 +13,5 @@ will alow you to input into Stock
 
 
 when first loading, port 3000 will only show you the main website
-entering port 4000 after satring server.js will allow you to add and view 
+entering port 4000 after staring server.js will allow you to add and view 
 info inputted 
